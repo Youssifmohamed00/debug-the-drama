@@ -1,0 +1,1100 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="مبادرة Debug the Drama هي مبادرة لرفاهية طلاب الهندسة تهدف إلى تحسين تجربة العمل الجماعي وتعزيز التواصل الصحي وبناء فرق أكثر احترامًا وأقل توترًا. فرق أفضل. عقول أكثر صحة.">
+    <title>Debug the Drama: فرق أفضل. عقول أكثر صحة.</title>
+
+    <!-- خطوط عربية واضحة ومريحة للقراءة مع بدائل للنظام -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Alexandria:wght@500;600;700&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- ملف التنسيق الرئيسي -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <!-- رابط تخطي سريع للوصول باستخدام لوحة المفاتيح -->
+    <a class="skip-link" href="#main-content">انتقل إلى المحتوى الرئيسي</a>
+
+    <!-- =========================================================
+         شريط التنقل العلوي
+         ========================================================= -->
+    <header class="site-header" id="site-header">
+        <div class="container nav-container">
+            <a href="#home" class="brand" aria-label="العودة إلى الصفحة الرئيسية لمبادرة Debug the Drama">
+                <svg class="brand-mark" width="38" height="38" viewBox="0 0 40 40" fill="none" aria-hidden="true">
+                    <rect x="3" y="5" width="24" height="19" rx="9" fill="#1F5C4B" />
+                    <path d="M10 22L8 29L16 24H10V22Z" fill="#1F5C4B" />
+                    <rect x="13" y="13" width="24" height="19" rx="9" fill="#E86F51" />
+                    <path d="M30 30L32 37L24 32H30V30Z" fill="#E86F51" />
+                    <circle cx="21" cy="22.5" r="1.7" fill="#FFFFFF" />
+                    <circle cx="25" cy="22.5" r="1.7" fill="#FFFFFF" />
+                    <circle cx="29" cy="22.5" r="1.7" fill="#FFFFFF" />
+                </svg>
+                <span class="brand-text">
+                    <span class="brand-name" dir="ltr">Debug the Drama</span>
+                    <span class="brand-tagline">رفاهية الطلاب</span>
+                </span>
+            </a>
+
+            <button
+                type="button"
+                class="nav-toggle"
+                id="nav-toggle"
+                aria-expanded="false"
+                aria-controls="primary-nav"
+                aria-label="فتح أو إغلاق قائمة التنقل"
+            >
+                <span class="nav-toggle-bar"></span>
+                <span class="nav-toggle-bar"></span>
+                <span class="nav-toggle-bar"></span>
+            </button>
+
+            <nav class="primary-nav" id="primary-nav" aria-label="التنقل الرئيسي">
+                <ul class="nav-list">
+                    <li><a href="#problem" class="nav-link">التحديات</a></li>
+                    <li><a href="#mission" class="nav-link">رسالتنا</a></li>
+                    <li><a href="#toolkit" class="nav-link">دليل العمل الجماعي</a></li>
+                    <li><a href="#conflict" class="nav-link">حل الخلافات</a></li>
+                    <li><a href="#resources" class="nav-link">الموارد</a></li>
+                    <li><a href="#about" class="nav-link">عن المبادرة</a></li>
+                </ul>
+                <a href="#survey" class="btn btn-primary btn-sm nav-cta">شارك في الاستبيان</a>
+            </nav>
+        </div>
+    </header>
+
+    <main id="main-content">
+
+        <!-- =========================================================
+             أ. القسم الرئيسي
+             ========================================================= -->
+        <section class="hero" id="home" aria-labelledby="hero-title">
+            <div class="hero-blob hero-blob-sage" aria-hidden="true"></div>
+            <div class="hero-blob hero-blob-coral" aria-hidden="true"></div>
+
+            <div class="container hero-grid">
+                <div class="hero-content">
+                    <p class="eyebrow">
+                        <span class="eyebrow-dot" aria-hidden="true"></span>
+                        مبادرة لرفاهية طلاب الهندسة
+                    </p>
+
+                    <h1 id="hero-title" class="hero-title">
+                        <span dir="ltr">Debug the <span class="title-accent">Drama</span></span>
+                    </h1>
+
+                    <p class="hero-slogan">فرق أفضل. عقول أكثر صحة.</p>
+
+                    <p class="hero-description">
+                        نساعد طلاب الهندسة على جعل المشاريع الجماعية تجربة أكثر هدوءًا وعدلًا واحترامًا. هدفنا أن نمنحك خطوات عملية للتواصل الواضح، وتوزيع المهام بإنصاف، والتعامل مع التوتر والخلافات دون أن تستنزف طاقتك.
+                    </p>
+
+                    <div class="hero-actions">
+                        <a href="#toolkit" class="btn btn-primary btn-lg">
+                            استكشف دليل العمل الجماعي
+                            <svg class="icon-directional" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                <path d="M5 12h14"></path>
+                                <path d="m13 6 6 6-6 6"></path>
+                            </svg>
+                        </a>
+                        <a href="#survey" class="btn btn-outline btn-lg">شاركنا تجربتك</a>
+                    </div>
+
+                    <ul class="hero-highlights" aria-label="محاور المبادرة">
+                        <li>
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                <path d="M20 6 9 17l-5-5"></path>
+                            </svg>
+                            أدوات عملية للفرق الطلابية
+                        </li>
+                        <li>
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                <path d="M20 6 9 17l-5-5"></path>
+                            </svg>
+                            تركيز على الصحة النفسية للطلاب
+                        </li>
+                        <li>
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                <path d="M20 6 9 17l-5-5"></path>
+                            </svg>
+                            مساحة ودودة وداعمة
+                        </li>
+                    </ul>
+                </div>
+
+                <div class="hero-media">
+                    <div class="hero-illustration-frame">
+                        <img
+                            src="assets/images/hero-teamwork.jpg"
+                            alt="رسم توضيحي لأربعة طلاب هندسة يجتمعون بهدوء حول طاولة خشبية ويتبادلون الأفكار مع دفاتر ومشروبات دافئة ونباتات"
+                            class="hero-illustration"
+                            width="640"
+                            height="480"
+                        >
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- =========================================================
+             ب. المشكلة والتحديات
+             ========================================================= -->
+        <section class="section section-white" id="problem" aria-labelledby="problem-title">
+            <div class="container">
+                <div class="section-header reveal">
+                    <p class="eyebrow eyebrow-green">التحديات</p>
+                    <h2 id="problem-title" class="section-title">المشاريع الجماعية لا ينبغي أن تستنزف طاقتك</h2>
+                    <p class="section-subtitle">
+                        أغلب التوتر داخل الفرق الطلابية لا ينتج عن نوايا سيئة، بل عن ضغط الدراسة، وغياب وضوح التوقعات، وعدم الاتفاق على طريقة صحية للعمل معًا.
+                    </p>
+                </div>
+
+                <div class="problem-grid">
+                    <article class="problem-card reveal">
+                        <div class="icon-badge icon-badge-navy" aria-hidden="true">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path>
+                                <path d="M8 10h.01"></path>
+                                <path d="M12 10h.01"></path>
+                                <path d="M16 10h.01"></path>
+                            </svg>
+                        </div>
+                        <h3 class="card-title">ضعف التواصل</h3>
+                        <p class="card-text">
+                            تضيع الرسائل، وتتأخر التحديثات، وتحل الافتراضات محل المتابعة الواضحة حتى تقترب مواعيد التسليم فجأة.
+                        </p>
+                    </article>
+
+                    <article class="problem-card reveal">
+                        <div class="icon-badge icon-badge-coral" aria-hidden="true">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="m16 16 3-8 3 8c-.87.65-1.92 1-3 1s-2.13-.35-3-1Z"></path>
+                                <path d="m2 16 3-8 3 8c-.87.65-1.92 1-3 1s-2.13-.35-3-1Z"></path>
+                                <path d="M7 21h10"></path>
+                                <path d="M12 3v18"></path>
+                                <path d="M3 7h2c2 0 5-1 7-2 2 1 5 2 7 2h2"></path>
+                            </svg>
+                        </div>
+                        <h3 class="card-title">توزيع غير عادل للأعباء</h3>
+                        <p class="card-text">
+                            يتحمل طالب أو اثنان الجزء الأكبر من العمل بينما يتردد آخرون في المبادرة، مما يخلق شعورًا صامتًا بالإحباط لدى الجميع.
+                        </p>
+                    </article>
+
+                    <article class="problem-card reveal">
+                        <div class="icon-badge icon-badge-green" aria-hidden="true">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+                                <circle cx="9" cy="12" r="5"></circle>
+                                <circle cx="15" cy="12" r="5"></circle>
+                            </svg>
+                        </div>
+                        <h3 class="card-title">سوء الفهم والخلافات</h3>
+                        <p class="card-text">
+                            تتصادم أساليب العمل المختلفة والآراء بسرعة، خاصة عندما تُفهم الملاحظات على أنها نقد شخصي بدلًا من كونها لتحسين العمل.
+                        </p>
+                    </article>
+
+                    <article class="problem-card reveal">
+                        <div class="icon-badge icon-badge-coral" aria-hidden="true">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+                                <rect x="8" y="2" width="8" height="4" rx="1"></rect>
+                                <path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2"></path>
+                                <path d="M9 14l2 2 4-4"></path>
+                            </svg>
+                        </div>
+                        <h3 class="card-title">غياب الالتزام والمسؤولية</h3>
+                        <p class="card-text">
+                            بدون مهام محددة ومواعيد داخلية واضحة، تبقى الوعود غامضة ويحل الارتباك في اللحظة الأخيرة محل التقدم الهادئ.
+                        </p>
+                    </article>
+
+                    <article class="problem-card reveal">
+                        <div class="icon-badge icon-badge-navy" aria-hidden="true">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M18 10h-1.26A8 8 0 1 0 9 20h9a5 5 0 0 0 0-10Z"></path>
+                            </svg>
+                        </div>
+                        <h3 class="card-title">التوتر والإحباط</h3>
+                        <p class="card-text">
+                            المحادثات المتوترة والسهر لإصلاح المفاجآت والشعور بعدم الاستماع تؤثر بشكل مباشر على النوم والثقة والراحة النفسية.
+                        </p>
+                    </article>
+
+                    <article class="problem-card reveal">
+                        <div class="icon-badge icon-badge-green" aria-hidden="true">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+                            </svg>
+                        </div>
+                        <h3 class="card-title">صعوبة وضع الحدود</h3>
+                        <p class="card-text">
+                            يتردد كثير من الطلاب في الاعتذار عن الاجتماعات غير المناسبة أو الرسائل المتأخرة أو المهام الإضافية خوفًا من إزعاج زملائهم.
+                        </p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- =========================================================
+             ج. رسالتنا
+             ========================================================= -->
+        <section class="section section-navy" id="mission" aria-labelledby="mission-title">
+            <div class="mission-glow" aria-hidden="true"></div>
+            <div class="container mission-layout">
+                <div class="mission-intro reveal">
+                    <p class="eyebrow eyebrow-light">رسالتنا</p>
+                    <h2 id="mission-title" class="section-title section-title-light">
+                        عادات صحية تصنع فرقًا أقوى وطلابًا أكثر راحة
+                    </h2>
+                    <p class="mission-lead">
+                        انطلقت مبادرة <span dir="ltr">Debug the Drama</span> لتجعل العمل الجماعي أقل إرهاقًا وأكثر دعمًا. بدلًا من لوم الأفراد، نساعد طلاب الهندسة على الاتفاق على عادات بسيطة وواضحة تضع الاحترام والإنصاف في المقدمة منذ اليوم الأول.
+                    </p>
+                    <div class="mission-note">
+                        <span class="mission-note-accent" aria-hidden="true"></span>
+                        <p>
+                            عندما يشعر كل فرد بالاحترام والوضوح وبأن صوته مسموع، تأتي نتائج المشروع الجيدة بشكل طبيعي.
+                        </p>
+                    </div>
+                </div>
+
+                <ol class="mission-list">
+                    <li class="mission-item reveal">
+                        <span class="mission-number" aria-hidden="true">01</span>
+                        <div>
+                            <h3 class="mission-item-title">تشجيع التواصل الصحي</h3>
+                            <p class="mission-item-text">نشر ثقافة الأسئلة الواضحة والمتابعة الدورية والمصارحة المبكرة حتى لا يبقى أحد في حالة تخمين.</p>
+                        </div>
+                    </li>
+                    <li class="mission-item reveal">
+                        <span class="mission-number" aria-hidden="true">02</span>
+                        <div>
+                            <h3 class="mission-item-title">تعزيز التوزيع العادل للأعباء</h3>
+                            <p class="mission-item-text">مساعدة الفرق على مواءمة المهام مع الوقت المتاح ونقاط القوة وأهداف التعلم بدلًا من الافتراضات الصامتة.</p>
+                        </div>
+                    </li>
+                    <li class="mission-item reveal">
+                        <span class="mission-number" aria-hidden="true">03</span>
+                        <div>
+                            <h3 class="mission-item-title">مساعدة الطلاب على إدارة الخلافات</h3>
+                            <p class="mission-item-text">تحويل لحظات التوتر إلى حوارات محترمة تركز على الهدف المشترك بدلًا من الاحتكاك الشخصي.</p>
+                        </div>
+                    </li>
+                    <li class="mission-item reveal">
+                        <span class="mission-number" aria-hidden="true">04</span>
+                        <div>
+                            <h3 class="mission-item-title">ترسيخ الاحترام المتبادل والمسؤولية</h3>
+                            <p class="mission-item-text">بناء اتفاقات واضحة يلتزم بها الجميع، مع مساحة آمنة لطلب المساعدة مبكرًا عند التعثر.</p>
+                        </div>
+                    </li>
+                    <li class="mission-item reveal">
+                        <span class="mission-number" aria-hidden="true">05</span>
+                        <div>
+                            <h3 class="mission-item-title">تقليل التوتر المرتبط بالعمل الجماعي</h3>
+                            <p class="mission-item-text">حماية وقت الراحة والحدود الشخصية خلال فترات الاختبارات والمواعيد النهائية الضاغطة.</p>
+                        </div>
+                    </li>
+                </ol>
+            </div>
+        </section>
+
+        <!-- =========================================================
+             د. دليل العمل الجماعي
+             ========================================================= -->
+        <section class="section section-offwhite" id="toolkit" aria-labelledby="toolkit-title">
+            <div class="container">
+                <div class="section-header reveal">
+                    <p class="eyebrow eyebrow-coral">دليل العمل الجماعي</p>
+                    <h2 id="toolkit-title" class="section-title">نصائح عملية يمكنك تجربتها في اجتماعك القادم</h2>
+                    <p class="section-subtitle">
+                        اضغط على أي بطاقة لعرض خطوات بسيطة وعبارات مقترحة تساعد فريقك على العمل بسلاسة أكبر.
+                    </p>
+                </div>
+
+                <!-- أزرار التصفية وزر توسيع/طي الكل -->
+                <div class="toolkit-controls reveal">
+                    <div class="filter-group" role="group" aria-label="تصفية موضوعات دليل العمل الجماعي">
+                        <button type="button" class="filter-chip is-active" data-filter="all" aria-pressed="true">جميع الموضوعات</button>
+                        <button type="button" class="filter-chip" data-filter="communication" aria-pressed="false">التواصل</button>
+                        <button type="button" class="filter-chip" data-filter="structure" aria-pressed="false">العدل والحدود</button>
+                        <button type="button" class="filter-chip" data-filter="culture" aria-pressed="false">الملاحظات والثقة</button>
+                    </div>
+                    <button type="button" class="btn-text" id="toggle-all-toolkit" aria-expanded="false">
+                        توسيع الكل
+                    </button>
+                </div>
+
+                <div class="toolkit-grid" id="toolkit-grid">
+                    <!-- البطاقة 1: التواصل الفعّال -->
+                    <article class="toolkit-card reveal" data-category="communication">
+                        <button
+                            type="button"
+                            class="toolkit-trigger"
+                            aria-expanded="false"
+                            aria-controls="toolkit-panel-1"
+                            id="toolkit-btn-1"
+                        >
+                            <span class="toolkit-trigger-left">
+                                <span class="toolkit-icon toolkit-icon-navy" aria-hidden="true">
+                                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                        <path d="M14 9a2 2 0 0 1-2 2H6l-4 4V4c0-1.1.9-2 2-2h8a2 2 0 0 1 2 2z"></path>
+                                        <path d="M18 9h2a2 2 0 0 1 2 2v11l-4-4h-6a2 2 0 0 1-2-2v-1"></path>
+                                    </svg>
+                                </span>
+                                <span class="toolkit-heading-group">
+                                    <span class="toolkit-tag">التواصل</span>
+                                    <span class="toolkit-title">التواصل الفعّال</span>
+                                </span>
+                            </span>
+                            <span class="toolkit-chevron" aria-hidden="true">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                                    <path d="m6 9 6 6 6-6"></path>
+                                </svg>
+                            </span>
+                        </button>
+                        <div class="toolkit-panel" id="toolkit-panel-1" role="region" aria-labelledby="toolkit-btn-1" hidden>
+                            <div class="toolkit-panel-inner">
+                                <p class="toolkit-summary">اختاروا قناة تواصل واحدة رئيسية، واجعلوا التحديثات مختصرة، ووثّقوا القرارات كتابةً.</p>
+                                <ul class="toolkit-tips">
+                                    <li>اتفقوا على تطبيق محادثة واحد حتى لا تتشتت التحديثات بين عدة منصات.</li>
+                                    <li>اختموا كل اجتماع بملخص من ثلاثة أسطر: ما تم الاتفاق عليه، من يتولى كل مهمة، ومتى المراجعة القادمة.</li>
+                                    <li>استخدموا إشارة سريعة للحالة (ممتاز، يحتاج متابعة، متعثر) لطلب الدعم مبكرًا.</li>
+                                </ul>
+                                <div class="starter-box">
+                                    <span class="starter-label">عبارة مقترحة</span>
+                                    <p>"قبل أن ننهي الاجتماع، ما رأيكم أن نكتب من سيتولى كل جزء ونتفق على مراجعة سريعة يوم الخميس؟"</p>
+                                </div>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- البطاقة 2: توزيع المسؤوليات بعدالة -->
+                    <article class="toolkit-card reveal" data-category="structure">
+                        <button
+                            type="button"
+                            class="toolkit-trigger"
+                            aria-expanded="false"
+                            aria-controls="toolkit-panel-2"
+                            id="toolkit-btn-2"
+                        >
+                            <span class="toolkit-trigger-left">
+                                <span class="toolkit-icon toolkit-icon-green" aria-hidden="true">
+                                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                        <rect x="3" y="3" width="7" height="7" rx="1.5"></rect>
+                                        <rect x="14" y="3" width="7" height="7" rx="1.5"></rect>
+                                        <rect x="3" y="14" width="7" height="7" rx="1.5"></rect>
+                                        <rect x="14" y="14" width="7" height="7" rx="1.5"></rect>
+                                    </svg>
+                                </span>
+                                <span class="toolkit-heading-group">
+                                    <span class="toolkit-tag">العدالة</span>
+                                    <span class="toolkit-title">توزيع المسؤوليات بعدالة</span>
+                                </span>
+                            </span>
+                            <span class="toolkit-chevron" aria-hidden="true">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                                    <path d="m6 9 6 6 6-6"></path>
+                                </svg>
+                            </span>
+                        </button>
+                        <div class="toolkit-panel" id="toolkit-panel-2" role="region" aria-labelledby="toolkit-btn-2" hidden>
+                            <div class="toolkit-panel-inner">
+                                <p class="toolkit-summary">وازنوا الجهد والوقت الفعلي، لا مجرد عدد النقاط المكتوبة في قائمة المهام.</p>
+                                <ul class="toolkit-tips">
+                                    <li>قسّموا الأجزاء الكبيرة إلى مهام أصغر لتكون واضحة وأسهل في التقدير.</li>
+                                    <li>لا تنسوا المهام غير المرئية مثل التنسيق، المراجعة اللغوية، ترتيب التقرير، وتجهيز العرض.</li>
+                                    <li>راعوا جداول الاختبارات والمختبرات لكل عضو قبل تثبيت المواعيد.</li>
+                                </ul>
+                                <div class="starter-box">
+                                    <span class="starter-label">عبارة مقترحة</span>
+                                    <p>"كم ساعة تقريبًا سيحتاج كل جزء؟ دعونا نتأكد أن العبء موزع بإنصاف بيننا هذا الأسبوع."</p>
+                                </div>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- البطاقة 3: وضع الحدود -->
+                    <article class="toolkit-card reveal" data-category="structure">
+                        <button
+                            type="button"
+                            class="toolkit-trigger"
+                            aria-expanded="false"
+                            aria-controls="toolkit-panel-3"
+                            id="toolkit-btn-3"
+                        >
+                            <span class="toolkit-trigger-left">
+                                <span class="toolkit-icon toolkit-icon-coral" aria-hidden="true">
+                                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                        <circle cx="12" cy="12" r="9"></circle>
+                                        <path d="M12 7v5l3 2"></path>
+                                    </svg>
+                                </span>
+                                <span class="toolkit-heading-group">
+                                    <span class="toolkit-tag">الحدود</span>
+                                    <span class="toolkit-title">وضع الحدود الصحية</span>
+                                </span>
+                            </span>
+                            <span class="toolkit-chevron" aria-hidden="true">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                                    <path d="m6 9 6 6 6-6"></path>
+                                </svg>
+                            </span>
+                        </button>
+                        <div class="toolkit-panel" id="toolkit-panel-3" role="region" aria-labelledby="toolkit-btn-3" hidden>
+                            <div class="toolkit-panel-inner">
+                                <p class="toolkit-summary">الحدود الواضحة تحمي طاقتك وتجعل التزام الفريق أكثر استقرارًا واحترامًا.</p>
+                                <ul class="toolkit-tips">
+                                    <li>اتفقوا على وقت مناسب للرد على الرسائل (مثلًا خلال يوم عمل واحد، مع هدوء في ساعات الليل المتأخرة).</li>
+                                    <li>حددوا وقت بداية ونهاية لكل اجتماع احترامًا لمحاضرات وأوقات بقية الأعضاء.</li>
+                                    <li>من حقك مراجعة جدولك قبل قبول مهام إضافية غير متفق عليها مسبقًا.</li>
+                                </ul>
+                                <div class="starter-box">
+                                    <span class="starter-label">عبارة مقترحة</span>
+                                    <p>"يمكنني إنجاز الرسومات بحلول الجمعة، لكنني أغلق رسائل المجموعة بعد الساعة التاسعة مساءً للحفاظ على راحتي."</p>
+                                </div>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- البطاقة 4: إدارة التوقعات -->
+                    <article class="toolkit-card reveal" data-category="communication">
+                        <button
+                            type="button"
+                            class="toolkit-trigger"
+                            aria-expanded="false"
+                            aria-controls="toolkit-panel-4"
+                            id="toolkit-btn-4"
+                        >
+                            <span class="toolkit-trigger-left">
+                                <span class="toolkit-icon toolkit-icon-navy" aria-hidden="true">
+                                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                        <path d="M9 11l3 3L22 4"></path>
+                                        <path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"></path>
+                                    </svg>
+                                </span>
+                                <span class="toolkit-heading-group">
+                                    <span class="toolkit-tag">التواصل</span>
+                                    <span class="toolkit-title">إدارة التوقعات</span>
+                                </span>
+                            </span>
+                            <span class="toolkit-chevron" aria-hidden="true">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                                    <path d="m6 9 6 6 6-6"></path>
+                                </svg>
+                            </span>
+                        </button>
+                        <div class="toolkit-panel" id="toolkit-panel-4" role="region" aria-labelledby="toolkit-btn-4" hidden>
+                            <div class="toolkit-panel-inner">
+                                <p class="toolkit-summary">التوقعات غير المعلنة هي أسرع طريق لخيبة الأمل، لذا تحدثوا عنها منذ البداية.</p>
+                                <ul class="toolkit-tips">
+                                    <li>اتفقوا مبكرًا على مستوى الجودة المطلوب لكل جزء، حتى تتضح الصورة للجميع.</li>
+                                    <li>ضعوا موعد تسليم داخليًا قبل الموعد الرسمي بيوم أو يومين لمنح الفريق وقتًا هادئًا للمراجعة.</li>
+                                    <li>اتفقوا على إبلاغ المجموعة فورًا إذا طرأ ظرف أو تأخر، فالإبلاغ المبكر أفضل دائمًا من الصمت.</li>
+                                </ul>
+                                <div class="starter-box">
+                                    <span class="starter-label">عبارة مقترحة</span>
+                                    <p>"ما الشكل المناسب للمسودة الأولى يوم الثلاثاء حتى نعمل جميعًا وفق نفس مستوى التفاصيل؟"</p>
+                                </div>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- البطاقة 5: تقديم واستقبال الملاحظات -->
+                    <article class="toolkit-card reveal" data-category="culture">
+                        <button
+                            type="button"
+                            class="toolkit-trigger"
+                            aria-expanded="false"
+                            aria-controls="toolkit-panel-5"
+                            id="toolkit-btn-5"
+                        >
+                            <span class="toolkit-trigger-left">
+                                <span class="toolkit-icon toolkit-icon-coral" aria-hidden="true">
+                                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                        <path d="M20.42 4.58a5.4 5.4 0 0 0-7.65 0l-.77.78-.77-.78a5.4 5.4 0 0 0-7.65 0C1.46 6.7 1.33 10.28 4 13l8 8 8-8c2.67-2.72 2.54-6.3.42-8.42z"></path>
+                                    </svg>
+                                </span>
+                                <span class="toolkit-heading-group">
+                                    <span class="toolkit-tag">الملاحظات</span>
+                                    <span class="toolkit-title">تقديم الملاحظات واستقبالها</span>
+                                </span>
+                            </span>
+                            <span class="toolkit-chevron" aria-hidden="true">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                                    <path d="m6 9 6 6 6-6"></path>
+                                </svg>
+                            </span>
+                        </button>
+                        <div class="toolkit-panel" id="toolkit-panel-5" role="region" aria-labelledby="toolkit-btn-5" hidden>
+                            <div class="toolkit-panel-inner">
+                                <p class="toolkit-summary">الملاحظات اللطيفة والمحددة تطوّر العمل دون أن تضع أحدًا في موقف دفاعي.</p>
+                                <ul class="toolkit-tips">
+                                    <li>ركّزوا على العمل والهدف المشترك، لا على شخصية الزميل أو أسلوبه.</li>
+                                    <li>اذكروا ما يسير بشكل جيد أولًا قبل اقتراح تعديل أو اثنين بشكل واضح ومحدد.</li>
+                                    <li>عند استقبال ملاحظة، خذوا لحظة للتفكير واسألوا لتوضيح الهدف بدلًا من الرد السريع.</li>
+                                </ul>
+                                <div class="starter-box">
+                                    <span class="starter-label">عبارة مقترحة</span>
+                                    <p>"ترتيب هذا الجزء واضح جدًا. إضافة مثال واحد مشروح قد تساعد القارئ على الفهم بشكل أسرع."</p>
+                                </div>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- البطاقة 6: بناء الثقة داخل الفريق -->
+                    <article class="toolkit-card reveal" data-category="culture">
+                        <button
+                            type="button"
+                            class="toolkit-trigger"
+                            aria-expanded="false"
+                            aria-controls="toolkit-panel-6"
+                            id="toolkit-btn-6"
+                        >
+                            <span class="toolkit-trigger-left">
+                                <span class="toolkit-icon toolkit-icon-green" aria-hidden="true">
+                                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                        <path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"></path>
+                                        <circle cx="9" cy="7" r="4"></circle>
+                                        <path d="M22 21v-2a4 4 0 0 0-3-3.87"></path>
+                                        <path d="M16 3.13a4 4 0 0 1 0 7.75"></path>
+                                    </svg>
+                                </span>
+                                <span class="toolkit-heading-group">
+                                    <span class="toolkit-tag">الثقة</span>
+                                    <span class="toolkit-title">بناء الثقة داخل الفريق</span>
+                                </span>
+                            </span>
+                            <span class="toolkit-chevron" aria-hidden="true">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                                    <path d="m6 9 6 6 6-6"></path>
+                                </svg>
+                            </span>
+                        </button>
+                        <div class="toolkit-panel" id="toolkit-panel-6" role="region" aria-labelledby="toolkit-btn-6" hidden>
+                            <div class="toolkit-panel-inner">
+                                <p class="toolkit-summary">الثقة تُبنى من تفاصيل صغيرة ومتكررة: الحضور، الصدق، وتقدير جهود الآخرين.</p>
+                                <ul class="toolkit-tips">
+                                    <li>خصصوا أول دقيقتين من الاجتماع للاطمئنان على بعضكم كزملاء قبل الدخول في قائمة المهام.</li>
+                                    <li>كونوا صريحين عند الحاجة للمساعدة، فطلب الدعم مبكرًا يقوّي الثقة أكثر من إخفاء الصعوبة.</li>
+                                    <li>اذكروا جهود زملائكم بوضوح داخل المجموعة وأثناء العرض النهائي.</li>
+                                </ul>
+                                <div class="starter-box">
+                                    <span class="starter-label">عبارة مقترحة</span>
+                                    <p>"شكرًا لمبادرتك في ترتيب العرض التقديمي، لقد خفّف ذلك الكثير عن الجميع هذا الأسبوع."</p>
+                                </div>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- =========================================================
+             هـ. حل الخلافات
+             ========================================================= -->
+        <section class="section section-white" id="conflict" aria-labelledby="conflict-title">
+            <div class="container">
+                <div class="conflict-intro-grid">
+                    <div class="reveal">
+                        <p class="eyebrow eyebrow-green">حل الخلافات</p>
+                        <h2 id="conflict-title" class="section-title">طريق هادئ للتعامل مع خلافات الفريق</h2>
+                        <p class="section-subtitle section-subtitle-left">
+                            الاختلاف في الرأي أمر طبيعي عندما يعمل أشخاص يهتمون بمشروعهم. الهدف ليس إلغاء التوتر تمامًا، بل إدارته باحترام قبل أن يتراكم الإحباط.
+                        </p>
+
+                        <!-- خطوات حل الخلاف الخمس -->
+                        <ol class="steps-list">
+                            <li class="step-item">
+                                <span class="step-badge" aria-hidden="true">1</span>
+                                <div>
+                                    <h3 class="step-title">تمهّل قبل الرد</h3>
+                                    <p class="step-text">انتظر حتى تهدأ قبل الرد في محادثة متوترة. استراحة قصيرة تمنع رسائل قد تندم على صياغتها لاحقًا.</p>
+                                </div>
+                            </li>
+                            <li class="step-item">
+                                <span class="step-badge" aria-hidden="true">2</span>
+                                <div>
+                                    <h3 class="step-title">استمع لتفهم</h3>
+                                    <p class="step-text">اسأل عمّا يحدث من وجهة نظر زميلك. كثيرًا ما يكون خلف التوتر ضغط دراسي، أو تعليمات غير واضحة، أو ظروف شخصية.</p>
+                                </div>
+                            </li>
+                            <li class="step-item">
+                                <span class="step-badge" aria-hidden="true">3</span>
+                                <div>
+                                    <h3 class="step-title">ركّز على المشكلة لا الشخص</h3>
+                                    <p class="step-text">صف ما حدث وأثره باستخدام عبارات واضحة تبدأ بـ "أنا أشعر" أو "نحن نحتاج"، وتجنب الاتهامات العامة مثل "أنت دائمًا".</p>
+                                </div>
+                            </li>
+                            <li class="step-item">
+                                <span class="step-badge" aria-hidden="true">4</span>
+                                <div>
+                                    <h3 class="step-title">اتفقوا على خطوة عملية قادمة</h3>
+                                    <p class="step-text">قرروا معًا ما الذي سيتغير في الفترة القادمة: تقسيم المهام، تحديد نقاط مراجعة، أو توضيح المسؤوليات.</p>
+                                </div>
+                            </li>
+                            <li class="step-item">
+                                <span class="step-badge" aria-hidden="true">5</span>
+                                <div>
+                                    <h3 class="step-title">تابعوا التقدم وامضوا قدمًا</h3>
+                                    <p class="step-text">راجعوا الاتفاق بعد عدة أيام. وإذا استمرت المشكلة دون تحسن، يمكن الاستعانة بمدرّس المادة أو المعيد بشكل محترم.</p>
+                                </div>
+                            </li>
+                        </ol>
+                    </div>
+
+                    <div class="conflict-media reveal">
+                        <div class="conflict-illustration-wrap">
+                            <img
+                                src="assets/images/conflict-dialogue.jpg"
+                                alt="رسم توضيحي لطالب وطالبة يتحدثان بهدوء واحترام أثناء تناول القهوة مع أشكال انسيابية ترمز للتفاهم"
+                                class="conflict-illustration"
+                                width="560"
+                                height="420"
+                            >
+                        </div>
+                        <aside class="gentle-callout" aria-label="تذكير عند استمرار الخلاف">
+                            <p class="gentle-callout-title">هل ما زال الوضع صعبًا؟</p>
+                            <p>
+                                إذا شعرت بأن الخلاف غير عادل أو غير مريح أو متكرر رغم المحاولات المحترمة للحوار، فمن حقك تمامًا مشاركة الأمر مع مدرّس المادة أو المعيد أو مكتب دعم الطلاب في جامعتك.
+                            </p>
+                        </aside>
+                    </div>
+                </div>
+
+                <!-- مستكشف المواقف الشائعة -->
+                <div class="scenarios-box reveal">
+                    <div class="scenarios-header">
+                        <h3 class="scenarios-title">أمثلة على مواقف شائعة في المشاريع الجماعية</h3>
+                        <p class="scenarios-subtitle">اختر موقفًا للمقارنة بين رد فعل يزيد التوتر وطريقة بنّاءة للحل.</p>
+                    </div>
+
+                    <div class="scenario-tabs" role="tablist" aria-label="مواقف الخلاف الشائعة">
+                        <button
+                            type="button"
+                            class="scenario-tab is-active"
+                            role="tab"
+                            id="tab-silent"
+                            aria-selected="true"
+                            aria-controls="panel-silent"
+                        >
+                            عضو غير متفاعل
+                        </button>
+                        <button
+                            type="button"
+                            class="scenario-tab"
+                            role="tab"
+                            id="tab-ideas"
+                            aria-selected="false"
+                            aria-controls="panel-ideas"
+                            tabindex="-1"
+                        >
+                            تعارض الأفكار
+                        </button>
+                        <button
+                            type="button"
+                            class="scenario-tab"
+                            role="tab"
+                            id="tab-deadline"
+                            aria-selected="false"
+                            aria-controls="panel-deadline"
+                            tabindex="-1"
+                        >
+                            تأخر في التسليم
+                        </button>
+                        <button
+                            type="button"
+                            class="scenario-tab"
+                            role="tab"
+                            id="tab-effort"
+                            aria-selected="false"
+                            aria-controls="panel-effort"
+                            tabindex="-1"
+                        >
+                            تفاوت الجهد
+                        </button>
+                    </div>
+
+                    <div class="scenario-panels">
+                        <!-- الموقف 1 -->
+                        <div class="scenario-panel is-active" role="tabpanel" id="panel-silent" aria-labelledby="tab-silent">
+                            <p class="scenario-situation">
+                                <strong>الموقف:</strong> لم يرد أحد أعضاء الفريق منذ عدة أيام وموعد تسليم جزئه قريب.
+                            </p>
+                            <div class="scenario-compare">
+                                <div class="compare-card compare-avoid">
+                                    <span class="compare-label">ما قد يزيد المشكلة</span>
+                                    <p>إرسال رسائل غاضبة في المجموعة العامة، أو لومه أمام الجميع، أو إنجاز عمله بصمت دون تواصل مسبق.</p>
+                                </div>
+                                <div class="compare-card compare-try">
+                                    <span class="compare-label">طريقة بنّاءة للحل</span>
+                                    <p>"مرحبًا، لاحظنا أننا لم نسمع منك هذا الأسبوع وأردنا الاطمئنان عليك. نحتاج أن نتفق على الجزء الخاص بك بحلول الغد حتى لا نضطر للعمل تحت الضغط، كيف يمكننا مساعدتك على المتابعة؟"</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- الموقف 2 -->
+                        <div class="scenario-panel" role="tabpanel" id="panel-ideas" aria-labelledby="tab-ideas" hidden>
+                            <p class="scenario-situation">
+                                <strong>الموقف:</strong> يتمسك عضوان بفكرتين مختلفتين تمامًا لتصميم المشروع أو تنفيذ الحل.
+                            </p>
+                            <div class="scenario-compare">
+                                <div class="compare-card compare-avoid">
+                                    <span class="compare-label">ما قد يزيد المشكلة</span>
+                                    <p>تحويل النقاش إلى منافسة شخصية حول من هو الأصح، أو السماح للصوت الأعلى بفرض القرار على الجميع.</p>
+                                </div>
+                                <div class="compare-card compare-try">
+                                    <span class="compare-label">طريقة بنّاءة للحل</span>
+                                    <p>"لكل فكرة نقاط قوة واضحة. ما رأيكم أن نقارن بينهما لمدة عشر دقائق وفق معايير التقييم والوقت المتاح لنختار الأنسب للمشروع؟"</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- الموقف 3 -->
+                        <div class="scenario-panel" role="tabpanel" id="panel-deadline" aria-labelledby="tab-deadline" hidden>
+                            <p class="scenario-situation">
+                                <strong>الموقف:</strong> تأخر تسليم أحد الأجزاء أو وصل غير مكتمل بعد الموعد الداخلي، مما عطّل عمل البقية.
+                            </p>
+                            <div class="scenario-compare">
+                                <div class="compare-card compare-avoid">
+                                    <span class="compare-label">ما قد يزيد المشكلة</span>
+                                    <p>كتمان الانزعاج حتى يوم العرض النهائي، أو التذمر خلف ظهر الزميل بدلًا من إعادة ضبط التوقعات معًا.</p>
+                                </div>
+                                <div class="compare-card compare-try">
+                                    <span class="compare-label">طريقة بنّاءة للحل</span>
+                                    <p>"عندما تأخرت المسودة، ضاق الوقت أمام البقية للمراجعة والدمج. في الجزء القادم، هل يمكننا مشاركة تحديث سريع قبل الموعد بيومين حتى ندعم بعضنا في الوقت المناسب؟"</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- الموقف 4 -->
+                        <div class="scenario-panel" role="tabpanel" id="panel-effort" aria-labelledby="tab-effort" hidden>
+                            <p class="scenario-situation">
+                                <strong>الموقف:</strong> في الأسبوع الأخير، تشعر أنك تتحمل النصيب الأكبر من المراجعة والتنسيق وإعداد العرض.
+                            </p>
+                            <div class="scenario-compare">
+                                <div class="compare-card compare-avoid">
+                                    <span class="compare-label">ما قد يزيد المشكلة</span>
+                                    <p>السهر لإنجاز كل شيء بمفردك مع افتراض أن الآخرين يجب أن يلاحظوا الضغط دون أن تتحدث.</p>
+                                </div>
+                                <div class="compare-card compare-try">
+                                    <span class="compare-label">طريقة بنّاءة للحل</span>
+                                    <p>"أشعر بضغط كبير لأن التعديلات الأخيرة وترتيب العرض يقعان عليّ وحدي. هل يمكننا كتابة المهام المتبقية الآن وتوزيعها بإنصاف قبل يوم الأربعاء؟"</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- =========================================================
+             و. الاستبيان
+             ========================================================= -->
+        <section class="section section-tint" id="survey" aria-labelledby="survey-title">
+            <div class="container">
+                <div class="survey-layout">
+                    <div class="survey-info reveal">
+                        <p class="eyebrow eyebrow-coral">الاستبيان</p>
+                        <h2 id="survey-title" class="section-title">شاركنا تجربتك مع العمل الجماعي</h2>
+                        <p class="section-subtitle section-subtitle-left">
+                            الاستماع المباشر لطلاب الهندسة يساعد مبادرة <span dir="ltr">Debug the Drama</span> على فهم التحديات الحقيقية داخل الفرق، وتطوير نصائح وموارد أكثر فائدة وواقعية.
+                        </p>
+
+                        <div class="privacy-card" role="note" aria-label="الخصوصية والموافقة">
+                            <div class="privacy-icon" aria-hidden="true">
+                                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                    <rect x="3" y="11" width="18" height="11" rx="2"></rect>
+                                    <path d="M7 11V7a5 5 0 0 1 10 0v4"></path>
+                                </svg>
+                            </div>
+                            <div>
+                                <h3 class="privacy-title">الخصوصية والموافقة</h3>
+                                <p class="privacy-text">
+                                    المشاركة اختيارية بالكامل، وجميع الإجابات مجهولة الهوية تمامًا؛ لا يتم جمع أي بريد إلكتروني أو بيانات شخصية، وستُستخدم النتائج لأغراض تعليمية فقط.
+                                </p>
+                            </div>
+                        </div>
+
+                        <div class="privacy-card privacy-card-green" role="note" aria-label="الوقت والنتائج">
+                            <div class="privacy-icon privacy-icon-green" aria-hidden="true">
+                                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                    <circle cx="12" cy="12" r="9"></circle>
+                                    <path d="M12 7v5l3 2"></path>
+                                </svg>
+                            </div>
+                            <div>
+                                <h3 class="privacy-title">الوقت والنتائج</h3>
+                                <p class="privacy-text">
+                                    يستغرق الاستبيان من 5 إلى 6 دقائق، وسيُشارك لاحقًا دليل إلكتروني مختصر يتضمن النتائج المجمّعة بشكل مجهول تمامًا وحلولًا عملية تفيد الدفعة.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- بطاقة الانتقال المباشر إلى الاستبيان -->
+                    <div class="survey-cta-card reveal" id="survey-cta-card">
+                        <div class="survey-cta-icon" aria-hidden="true">
+                            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M9 11l3 3L22 4"></path>
+                                <path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"></path>
+                            </svg>
+                        </div>
+                        <span class="placeholder-badge">استبيان متاح الآن</span>
+                        <h3 class="survey-cta-title">صوتك يصنع فرقًا حقيقيًا</h3>
+                        <p class="survey-cta-text">
+                            انتقل مباشرة إلى نموذج جوجل لمشاركة تجربتك مع المشاريع الجماعية بشكل مريح وسريع من الهاتف أو الحاسوب.
+                        </p>
+                        <div class="survey-cta-actions">
+                            <a
+                                href="https://forms.gle/2zWEufqXdeNucV6g8"
+                                target="_blank"
+                                rel="noopener noreferrer"
+                                class="btn btn-coral-solid btn-lg survey-cta-btn"
+                            >
+                                افتح الاستبيان الآن
+                                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                    <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+                                    <polyline points="15 3 21 3 21 9"></polyline>
+                                    <line x1="10" y1="14" x2="21" y2="3"></line>
+                                </svg>
+                            </a>
+                            <button
+                                type="button"
+                                class="btn btn-outline btn-lg survey-copy-btn"
+                                id="copy-survey-link-btn"
+                                data-survey-url="https://forms.gle/2zWEufqXdeNucV6g8"
+                            >
+                                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                    <rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect>
+                                    <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path>
+                                </svg>
+                                نسخ رابط الاستبيان
+                            </button>
+                        </div>
+                        <p class="survey-copy-status" id="survey-copy-status" role="status" aria-live="polite" hidden></p>
+                        <p class="survey-cta-note">يُفتح الاستبيان في صفحة جديدة عبر نماذج جوجل.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- =========================================================
+             ز. الموارد
+             ========================================================= -->
+        <section class="section section-white" id="resources" aria-labelledby="resources-title">
+            <div class="container">
+                <div class="section-header reveal">
+                    <p class="eyebrow eyebrow-green">الموارد</p>
+                    <h2 id="resources-title" class="section-title">أدلة ومواد مفيدة لعمل جماعي أكثر صحة</h2>
+                    <p class="section-subtitle">
+                        حمّل الدليل العملي لمساعدة فريقك على عمل جماعي أكثر تنظيمًا وهدوءًا.
+                    </p>
+                </div>
+
+                <!-- بطاقة الدليل القابل للتنزيل -->
+                <article class="resource-feature reveal">
+                    <div class="resource-feature-visual" aria-hidden="true">
+                        <div class="doc-mockup">
+                            <span class="doc-mockup-tag">دليل</span>
+                            <span class="doc-mockup-line doc-mockup-line-lg"></span>
+                            <span class="doc-mockup-line"></span>
+                            <span class="doc-mockup-line doc-mockup-line-sm"></span>
+                            <span class="doc-mockup-accent"></span>
+                        </div>
+                    </div>
+                    <div class="resource-feature-content">
+                        <span class="placeholder-badge placeholder-badge-light">ملف قريبًا</span>
+                        <h3 class="resource-feature-title">دليل <span dir="ltr">Debug the Drama</span> للعمل الجماعي والرفاهية</h3>
+                        <p class="resource-feature-text">
+                            دليل عملي قابل للطباعة يساعد الفرق الطلابية على بداية منظمة، والاتفاق على عادات صحية، والتعامل مع التوتر والخلافات بهدوء.
+                        </p>
+                        <div class="resource-feature-actions">
+                            <a
+                                href="assets/documents/debug-the-drama-guide.pdf"
+                                class="btn btn-coral-solid"
+                                id="pdf-download-btn"
+                                download
+                                data-placeholder="true"
+                            >
+                                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                    <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                                    <polyline points="7 10 12 15 17 10"></polyline>
+                                    <line x1="12" y1="15" x2="12" y2="3"></line>
+                                </svg>
+                                تنزيل الدليل
+                            </a>
+                            <span class="resource-status-pill" id="pdf-status-label">قيد الإعداد: لم يُرفق الملف بعد</span>
+                        </div>
+                        <p class="resource-feedback" id="pdf-feedback" role="status" aria-live="polite" hidden></p>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <!-- =========================================================
+             ح. عن المبادرة
+             ========================================================= -->
+        <section class="section section-offwhite" id="about" aria-labelledby="about-title">
+            <div class="container">
+                <div class="about-grid">
+                    <div class="about-story reveal">
+                        <p class="eyebrow eyebrow-coral">عن المبادرة</p>
+                        <h2 id="about-title" class="section-title">لماذا أنشأنا <span dir="ltr">Debug the Drama</span>؟</h2>
+                        <p class="about-text">
+                            يقضي طلاب الهندسة ساعات طويلة في المشاريع والمعامل والعمل الجماعي، وغالبًا ما يكون أكبر مصدر للتوتر هو عدم وضوح التوقعات، أو تفاوت الجهد، أو صعوبة إدارة الخلافات داخل الفريق.
+                        </p>
+                        <p class="about-text">
+                            أُنشئت مبادرة <strong dir="ltr">Debug the Drama</strong> لتكون نقطة بداية بسيطة وهادئة وبعيدة عن اللوم، تساعد الطلاب على الحديث عن تحديات العمل الجماعي مبكرًا وإنجاز مشاريعهم باحترام وراحة نفسية أفضل.
+                        </p>
+
+                        <div class="values-row" aria-label="قيمنا الأساسية">
+                            <span class="value-pill">التعاطف</span>
+                            <span class="value-pill">العدالة</span>
+                            <span class="value-pill">الاحترام المتبادل</span>
+                            <span class="value-pill">الرفاهية أولًا</span>
+                        </div>
+                    </div>
+
+                    <aside class="about-context-card reveal" aria-label="معلومات المبادرة">
+                        <span class="placeholder-badge">معلومات عامة</span>
+                        <h3 class="card-title">معلومات المبادرة</h3>
+                        <p class="card-text">
+                            مبادرة طلابية تهدف إلى تعزيز ثقافة العمل الجماعي الصحي ورفاهية الطلاب.
+                        </p>
+                        <dl class="context-list">
+                            <div>
+                                <dt>المجال</dt>
+                                <dd>العمل الجماعي ورفاهية الطلاب</dd>
+                            </div>
+                            <div>
+                                <dt>الفئة المستهدفة</dt>
+                                <dd>طلاب الهندسة</dd>
+                            </div>
+                            <div>
+                                <dt>الجهة</dt>
+                                <dd>كلية الهندسة، جامعة عين شمس</dd>
+                            </div>
+                            <div>
+                                <dt>التواصل</dt>
+                                <dd><a href="mailto:youssifmohammed882@gmail.com" class="contact-email-link" dir="ltr">youssifmohammed882@gmail.com</a></dd>
+                            </div>
+                        </dl>
+                    </aside>
+                </div>
+
+                <!-- أعضاء الفريق -->
+                <div class="team-section reveal">
+                    <div class="team-header">
+                        <h3 class="team-heading">أعضاء الفريق</h3>
+                        <p class="team-subtext">كلية الهندسة، جامعة عين شمس</p>
+                    </div>
+
+                    <div class="team-grid">
+                        <article class="team-card">
+                            <div class="avatar-placeholder" aria-hidden="true">01</div>
+                            <h4 class="team-name">يوسف محمد</h4>
+                        </article>
+
+                        <article class="team-card">
+                            <div class="avatar-placeholder avatar-green" aria-hidden="true">02</div>
+                            <h4 class="team-name">حسين وسام</h4>
+                        </article>
+
+                        <article class="team-card">
+                            <div class="avatar-placeholder avatar-coral" aria-hidden="true">03</div>
+                            <h4 class="team-name">علي احمد</h4>
+                        </article>
+
+                        <article class="team-card">
+                            <div class="avatar-placeholder avatar-green" aria-hidden="true">04</div>
+                            <h4 class="team-name">مينا زكي</h4>
+                        </article>
+
+                        <article class="team-card">
+                            <div class="avatar-placeholder avatar-coral" aria-hidden="true">05</div>
+                            <h4 class="team-name">يوسف فضل</h4>
+                        </article>
+
+                        <article class="team-card">
+                            <div class="avatar-placeholder" aria-hidden="true">06</div>
+                            <h4 class="team-name">حسن احمد</h4>
+                        </article>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- =========================================================
+         التذييل
+         ========================================================= -->
+    <footer class="site-footer">
+        <div class="container footer-top">
+            <div class="footer-brand">
+                <a href="#home" class="brand brand-footer">
+                    <svg class="brand-mark" width="34" height="34" viewBox="0 0 40 40" fill="none" aria-hidden="true">
+                        <rect x="3" y="5" width="24" height="19" rx="9" fill="#3B8C74" />
+                        <path d="M10 22L8 29L16 24H10V22Z" fill="#3B8C74" />
+                        <rect x="13" y="13" width="24" height="19" rx="9" fill="#E86F51" />
+                        <path d="M30 30L32 37L24 32H30V30Z" fill="#E86F51" />
+                        <circle cx="21" cy="22.5" r="1.7" fill="#FFFFFF" />
+                        <circle cx="25" cy="22.5" r="1.7" fill="#FFFFFF" />
+                        <circle cx="29" cy="22.5" r="1.7" fill="#FFFFFF" />
+                    </svg>
+                    <span class="brand-text">
+                        <span class="brand-name brand-name-light" dir="ltr">Debug the Drama</span>
+                        <span class="brand-tagline brand-tagline-light">فرق أفضل. عقول أكثر صحة.</span>
+                    </span>
+                </a>
+                <p class="footer-note">
+                    مبادرة لرفاهية الطلاب تدعم العمل الجماعي الصحي، والتواصل الواضح، وتجارب المشاريع الأكثر هدوءًا واحترامًا.
+                </p>
+            </div>
+
+            <nav class="footer-nav" aria-label="روابط الاستكشاف">
+                <h2 class="footer-heading">استكشف</h2>
+                <ul>
+                    <li><a href="#problem">التحديات</a></li>
+                    <li><a href="#mission">رسالتنا</a></li>
+                    <li><a href="#toolkit">دليل العمل الجماعي</a></li>
+                    <li><a href="#conflict">حل الخلافات</a></li>
+                </ul>
+            </nav>
+
+            <nav class="footer-nav" aria-label="روابط المشاركة">
+                <h2 class="footer-heading">شارك معنا</h2>
+                <ul>
+                    <li><a href="#survey">الاستبيان</a></li>
+                    <li><a href="#resources">الموارد والدليل</a></li>
+                    <li><a href="#about">عن المبادرة</a></li>
+                </ul>
+            </nav>
+
+            <div class="footer-contact">
+                <h2 class="footer-heading">التواصل</h2>
+                <p class="footer-placeholder"><a href="mailto:youssifmohammed882@gmail.com" class="footer-email-link" dir="ltr">youssifmohammed882@gmail.com</a></p>
+                <a href="#home" class="back-to-top" aria-label="العودة إلى أعلى الصفحة">
+                    العودة للأعلى
+                    <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <path d="M12 19V5"></path>
+                        <path d="m5 12 7-7 7 7"></path>
+                    </svg>
+                </a>
+            </div>
+        </div>
+
+        <div class="container footer-bottom">
+            <p>&copy; <span id="current-year">2026</span> <span dir="ltr">Debug the Drama</span>: مبادرة لرفاهية الطلاب</p>
+            <p>فرق أفضل. عقول أكثر صحة.</p>
+        </div>
+    </footer>
+
+    <!-- ملف التفاعل الرئيسي -->
+    <script src="js/script.js"></script>
+</body>
+
+</html>
